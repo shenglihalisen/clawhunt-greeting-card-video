@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1630"/><stop offset="0.6" stop-color="#1b2f5e"/><stop offset="1" stop-color="#3a5a9a"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#d99a3a"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g fill="#bfe3ff" opacity="0.8">
+    <circle cx="180" cy="140" r="4"/><circle cx="420" cy="260" r="3"/><circle cx="700" cy="120" r="5"/><circle cx="1100" cy="200" r="3"/>
+    <circle cx="1420" cy="150" r="4"/><circle cx="1680" cy="280" r="3"/><circle cx="900" cy="90" r="2"/><circle cx="1560" cy="90" r="2"/>
+  </g>
+  <g opacity="0.9">
+    <ellipse cx="480" cy="420" rx="60" ry="78" fill="#ffb35c"/><rect x="452" y="492" width="56" height="16" rx="4" fill="#ffd166"/>
+    <ellipse cx="1440" cy="380" rx="52" ry="68" fill="#ff9d4d"/><rect x="1416" y="442" width="48" height="14" rx="4" fill="#ffd166"/>
+  </g>
+  <rect x="560" y="330" width="800" height="520" rx="28" fill="#fff8ea" stroke="url(#gold)" stroke-width="10"/>
+  <rect x="590" y="360" width="740" height="460" rx="18" fill="none" stroke="#d99a3a" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="960" y="540" text-anchor="middle" font-family="serif" font-size="96" fill="#7a1f1a">拾光贺卡</text>
+  <text x="960" y="640" text-anchor="middle" font-family="serif" font-size="44" fill="#3a2a1a">愿这一年的每一束光</text>
+  <text x="960" y="710" text-anchor="middle" font-family="serif" font-size="44" fill="#3a2a1a">都落在你走过的路上</text>
+  <g transform="translate(1300 790)"><rect x="-46" y="-46" width="92" height="92" rx="12" fill="#c23b2a"/><text x="0" y="14" text-anchor="middle" font-family="serif" font-size="44" fill="#fff6e0">拾光</text></g>
+  <text x="960" y="1010" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#8fb3e6">参考分镜图 · reference.svg · 原创自绘 CC0-1.0</text>
+</svg>

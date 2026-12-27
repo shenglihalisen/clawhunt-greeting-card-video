@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>拾光贺卡 · 30 秒代码生成节日贺卡视频</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>拾光贺卡 <small>30s Procedural Greeting Card Video · 1920×1080 / 1080×1920</small></h1>
+    <div class="badge" id="scene-name">S01_SNOW_OPEN</div>
+  </header>
+  <main>
+    <section class="stage-wrap">
+      <canvas id="stage" width="1920" height="1080" aria-label="贺卡视频画布"></canvas>
+      <div class="transport">
+        <button id="btn-play">播放</button>
+        <button id="btn-replay">重播</button>
+        <input id="scrub" type="range" min="0" max="29999" step="33" value="0" aria-label="时间轴">
+        <span id="time-label">00:00.0 / 00:30.0</span>
+      </div>
+    </section>
+    <aside>
+      <h2>主题</h2>
+      <div class="row" id="theme-buttons"></div>
+      <h2>祝福文案</h2>
+      <div class="row" id="greet-buttons"></div>
+      <label>标题 <input id="in-title" type="text" maxlength="12"></label>
+      <label>第一行 <input id="in-line1" type="text" maxlength="20"></label>
+      <label>第二行 <input id="in-line2" type="text" maxlength="20"></label>
+      <label>落款 <input id="in-sign" type="text" maxlength="16"></label>
+      <h2>画幅</h2>
+      <div class="row">
+        <button id="btn-wide">横屏 1920×1080</button>
+        <button id="btn-tall">竖屏 1080×1920</button>
+      </div>
+      <p class="tip">空格：播放/暂停 · ←/→：逐帧 ±1/30 秒 · 纯本地 Canvas 2D，无外部素材。</p>
+      <pre id="verify-result" hidden></pre>
+    </aside>
+  </main>
+  <footer>原创 MIT 代码 / CC0-1.0 文案与图形 · <a href="../README.md">题包说明</a></footer>
+  <script src="timeline.js"></script>
+  <script src="scenes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

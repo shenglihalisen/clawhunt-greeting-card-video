@@ -1,0 +1,10 @@
+{
+  "duration_ms": 30000,
+  "fps": 30,
+  "frames": 900,
+  "themes": [
+    {"id": "snow", "name": "雪夜银蓝", "bg": ["#0b1630", "#1b2f5e", "#3a5a9a"], "accent": "#bfe3ff", "accent2": "#ffd27d", "text": "#f4f8ff", "soft": "#8fb3e6"},
+    {"id": "gold", "name": "暖金新春", "bg": ["#3a0d0d", "#7a1f1a", "#c23b2a"], "accent": "#ffd166", "accent2": "#ff8a5c", "text": "#fff6e0", "soft": "#f2b880"},
+    {"id": "aurora", "name": "极光紫", "bg": ["#0e0a2a", "#2a1a5e", "#4a2f9a"], "accent": "#8ef0d8", "accent2": "#e29bff", "text": "#f6f0ff", "soft": "#b39df0"}
+  ]
+}

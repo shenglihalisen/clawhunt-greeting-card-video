@@ -1,0 +1,24 @@
+:root{--bg:#0b1020;--panel:#151c33;--ink:#eef2ff;--muted:#8d9ab8;--line:#2a3554;--accent:#ffd166}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 22px;background:var(--panel);border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1{margin:0;font-size:19px}h1 small{font-weight:400;font-size:12px;color:var(--muted);margin-left:8px}
+.badge{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:12px;color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;padding:18px 22px;max-width:1560px;margin:0 auto;align-items:start}
+canvas{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#000}
+.transport{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.transport input[type=range]{flex:1;min-width:180px;accent-color:var(--accent)}
+#time-label{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);min-width:150px}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+aside h2{margin:6px 0 2px;font-size:12px;color:var(--muted);letter-spacing:.4px}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-size:13px;cursor:pointer;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+button:hover{border-color:var(--accent)}
+button.active{background:var(--accent);color:#201600;border-color:var(--accent);font-weight:600}
+label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+label input{flex:1;max-width:190px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font:inherit;font-size:13px}
+.tip{font-size:11px;color:var(--muted);margin:6px 0 0}
+#verify-result{background:#081018;color:#8ef0c0;border-radius:8px;padding:8px;font-size:11px;white-space:pre-wrap;overflow:auto;max-height:260px}
+footer{text-align:center;padding:12px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:980px){main{grid-template-columns:1fr;padding:12px}}
+@media (max-width:480px){header{padding:10px 12px}h1{font-size:15px}aside{padding:10px}}
